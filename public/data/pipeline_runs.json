@@ -1,5 +1,21 @@
 [
   {
+    "id": "run-1798915145",
+    "timestamp": "2027-01-02T18:39:05.073083",
+    "status": "WARNING",
+    "raw_records_extracted": 40,
+    "clean_records_output": 0,
+    "records_dropped": 40,
+    "avg_quality_score": 0,
+    "duration_seconds": 2.64,
+    "sources_scraped": [
+      "BookMyShow",
+      "BoxOfficeMojo",
+      "Wikipedia",
+      "IMDb Top Rated"
+    ]
+  },
+  {
     "id": "run-1798873028",
     "timestamp": "2027-01-02T06:57:08.147668",
     "status": "WARNING",
@@ -776,22 +792,6 @@
     "records_dropped": 99,
     "avg_quality_score": 0,
     "duration_seconds": 5.87,
-    "sources_scraped": [
-      "BookMyShow",
-      "BoxOfficeMojo",
-      "Wikipedia",
-      "IMDb Top Rated"
-    ]
-  },
-  {
-    "id": "run-1796773304",
-    "timestamp": "2026-12-08T23:41:44.452167",
-    "status": "WARNING",
-    "raw_records_extracted": 99,
-    "clean_records_output": 0,
-    "records_dropped": 99,
-    "avg_quality_score": 0,
-    "duration_seconds": 6.26,
     "sources_scraped": [
       "BookMyShow",
       "BoxOfficeMojo",
